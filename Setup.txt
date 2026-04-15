@@ -1,0 +1,7 @@
+
+
+Download llama.cpp from ==> https://github.com/ggml-org/llama.cpp/releases
+
+Download model from huggingface ==> https://huggingface.co/jfer1015/Mistral-7B-Instruct-v0.3-Q4_K_M-GGUF/tree/main
+
+Run llama.cpp server ==> llama-server.exe -m mistral-7b-instruct-v0.3-q4_k_m.gguf --port 8080 --ctx-size 4096
